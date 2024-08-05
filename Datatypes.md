@@ -95,3 +95,5 @@ First, its the position (refer to the image above) then the side its on. This ex
 
 ## typedata for producer subtype
 Producers create resources from thin air, and thus gain a new value in their typedata called 'material'. This material is the item they create. It uses the same identifier syntax like every other item reference.
+
+Heres an example: `"material":"wood"`
