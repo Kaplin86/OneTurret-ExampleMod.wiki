@@ -1,4 +1,3 @@
-# Mod Formatting
 Mod formatting is very flexible when it comes to one turret mods.
 
 There are a few things that are required thats directly inside your mod's folder:
