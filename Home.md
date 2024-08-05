@@ -7,8 +7,9 @@ Now, Im no expert at writing wikis but I will try my best!
 - Replacing textures
 - Custom Conveyors
 
-## Resources:
-- Proper Spriting
-- Mod Formatting
+## Resources (by order of importance):
+- [Mod Data](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Mod-Formatting)
+- [Datatypes](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Datatypes)
+- [Proper Spriting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Proper-Spriting)
 - Item Formatting
 - Tile Formatting
