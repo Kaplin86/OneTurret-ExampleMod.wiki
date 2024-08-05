@@ -90,7 +90,8 @@ No matter the rotation of your tile it always stays like this. 0,0 is always in 
 
 The new inputside and outputside are formatted like this: `{"pos":"(0, -1)","side":"north"}`
 
+First, its the position (refer to the image above) then the side its on. This example has its inputside/outputside on the bottom-left's south face. `{"pos":"(0, 0)","side":"south"}`
+
+
 ## typedata for producer subtype
 Producers create resources from thin air, and thus gain a new value in their typedata called 'material'. This material is the item they create. It uses the same identifier syntax like every other item reference.
-
-First, its the position (refer to the image above) then the side its on. This example has its inputside/outputside on the bottom-left's south face. `{"pos":"(0, 0)","side":"south"}`
