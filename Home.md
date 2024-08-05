@@ -1,6 +1,5 @@
 # Welcome to the OneTurret Modding wiki!
-Now, Im no expert at writing wikis but I will try my best!
-
+Whenever you require help, remember you can go to the [One Turret Discord Server](https://discord.gg/gHpC5TsUc6) to
 ## Tutorials:
 - Adding your first item
 - Adding your first building
@@ -11,5 +10,5 @@ Now, Im no expert at writing wikis but I will try my best!
 - [Mod Data](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Mod-Formatting)
 - [Datatypes](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Datatypes)
 - [Proper Spriting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Proper-Spriting)
-- Item Formatting
+- [Item Formatting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Item-Formatting)
 - Tile Formatting
