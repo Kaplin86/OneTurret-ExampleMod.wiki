@@ -24,3 +24,7 @@ Heres an example for recipedata overwriting `"def:iron":{
 
 ## Example Item from example mod with comments
 [compressediron.json](https://github.com/user-attachments/files/16503104/compressediron.json)
+
+
+## Visuals
+For the visuals of your item, you need a image with the same internalname as your item. The file can be in any folder in your mod as long as it's in at least one folder. Read more at [proper spriting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Proper-Spriting)
