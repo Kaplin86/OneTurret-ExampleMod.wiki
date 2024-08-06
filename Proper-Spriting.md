@@ -16,3 +16,6 @@ SVGs are the primary default, as the core game is normally vector art that was c
 
 ## Official sources
 Heres a google drive with tons of the original SVGs for the game: https://drive.google.com/drive/folders/1cpGrjMnn1KlUHStyf34pGyS8x_CowDX2?usp=sharing
+
+##Application
+By default, all textures without a identifier (e.g: "lumber.png" not "def:lumber.png") will get its identifier. Unlike normal identifier syntax, images act differently where you use the ";" symbol instead of the ":" symbol.
