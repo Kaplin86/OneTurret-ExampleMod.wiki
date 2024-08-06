@@ -7,10 +7,10 @@ When creating a custom-modded item, you simply need a json in any folder in your
 > The display name your item uses in ui
 
 "bulletdata" 
-> Refer to bulletdata, **BUT you cant mention the item's name**, so simply having `"bulletdata": { "damage":13 }` in your json works.
+> Refer to [bulletdata](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Datatypes#bulletdata), **BUT you cant mention the item's name**, so simply having `"bulletdata": { "damage":13 }` in your json works.
 
 "recipedata"
-> Refer to recipedata, **BUT you cant mention the item's name**, so simply having `"recipedata": { "def:furnace" : "exampleitem"} ` in your json works. Remember to have identifiers for items that arent from your mod (e.g: def for base game items)
+> Refer to [recipedata](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Datatypes#recipedata), **BUT you cant mention the item's name**, so simply having `"recipedata": { "def:furnace" : "exampleitem"} ` in your json works. Remember to have identifiers for items that arent from your mod (e.g: def for base game items)
 
 ## Overwriting
 Inside your item json, you can also affect other item's datas too.
