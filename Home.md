@@ -1,5 +1,5 @@
 # Welcome to the OneTurret Modding wiki!
-Whenever you require help, remember you can go to the [One Turret Discord Server](https://discord.gg/gHpC5TsUc6) to
+Whenever you require help, remember you can go to the [One Turret Discord Server](https://discord.gg/gHpC5TsUc6) to get additional help
 ## Tutorials (in order of intended progression):
 - [Setting up your mod](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Setting-up-your-mod)
 - [Adding your first item](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-item)
