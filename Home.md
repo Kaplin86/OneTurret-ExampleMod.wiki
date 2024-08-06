@@ -11,4 +11,4 @@ Whenever you require help, remember you can go to the [One Turret Discord Server
 - [Datatypes](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Datatypes)
 - [Proper Spriting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Proper-Spriting)
 - [Item Formatting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Item-Formatting)
-- Tile Formatting
+- [Tile Formatting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Tile-Formatting)
