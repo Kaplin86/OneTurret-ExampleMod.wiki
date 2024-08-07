@@ -1,3 +1,5 @@
+Public Link for all current datatypes [Link!](https://drive.google.com/drive/folders/1-x56ZiLBlJx0b2_0WEu4C6xVW0LdS4Mn?usp=sharing)
+
 In one turret, there are three main data types. That being:
 - recipedata
 - bulletdata
