@@ -31,7 +31,7 @@ Heres an example with ironbullet `"ironbullet":{
 		"damage":7
 	}`
 
-> **NOTE: The market gives 5 * damage currency of the item that is inputted, so keep that in mind when balancing items!**
+> **NOTE: The market gives 2 * damage currency of the item that is inputted, so keep that in mind when balancing items!**
 
 bulletdata can have the following additional effects. Some will also require additional values, and the ones that do, you will see the recommended value:
 - burn
