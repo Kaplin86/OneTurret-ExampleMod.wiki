@@ -6,7 +6,7 @@ Whenever you require help, remember you can go to the [One Turret Discord Server
 - [Adding your first building](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-building)
 - [Adding your first ore](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-ore)
 - [Replacing textures](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Replacing-textures)
-- Custom Conveyors
+- [Custom Conveyors](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-conveyor)
 - [Uploading your mod to mod browser](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Uploading-your-mod-to-browser)
 
 ## Resources (by order of importance):
@@ -15,3 +15,4 @@ Whenever you require help, remember you can go to the [One Turret Discord Server
 - [Proper Spriting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Proper-Spriting)
 - [Item Formatting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Item-Formatting)
 - [Tile Formatting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Tile-Formatting)
+- [Conveyor Types](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Conveyor-Types)
