@@ -83,7 +83,7 @@ Here is each property and what they achieve:
 >A bullet that will almost always hit an enemy: ```{"seeking": 100}```
 
 "orelevel"
->This property defines how much of a corresponding ore tile will generate
+>This property defines how much of a corresponding ore tile will generate. The value has to be between -1 or 1, -1 being no ore, 0 being half amount, and 1 being maximum amount.
 
 >A orelevel that will barely cover a map with the corresponding ore: ```{"orelevel": -0.9}```
 
