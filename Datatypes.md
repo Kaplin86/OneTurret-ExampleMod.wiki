@@ -33,14 +33,60 @@ Heres an example with ironbullet `"ironbullet":{
 
 > **NOTE: The market gives 2 * damage currency of the item that is inputted, so keep that in mind when balancing items!**
 
-bulletdata can have the following additional effects. Some will also require additional values, and the ones that do, you will see the recommended value:
-- burn
-- scatter (3)
+### Effects
+A bullet "effect" is a state that is applied onto an enemy by a bullet, for example things like a burn
+Here is each effect and what they achieve:
 
-Heres an example with effects `"superscatter":{
-		"damage":13,
-		"scatter":3,
-	}`
+"burn"
+>This effect has 2 parameters [Duration of effect, Intensity of damage] and will apply a damage over time effect on the enemy for the specified time
+each second
+
+>A burn that damages 10 damage every second, for 2 seconds: ```{"burn": [2, 10]}```
+
+"freeze"
+>This effect has 2 parameters [Duration of effect, Slowness modifier] and will slow an enemy down for the specified time
+
+>A freeze that slows an enemy down by 20 for 5 seconds: ```{"freeze": [5, 20]}```
+
+### Properties
+A "property" in bullet data is a subset of attributes that modifies how a bullet looks or functions, for example how it spins etc.
+Here is each property and what they achieve:
+
+"damage"
+>This property defines how many points of damage a bullet will do on enemy contact
+
+>A bullet that does 10 hit points of damage to enemies ```{"damage": 10}```
+
+"scatter"
+>This property makes it so when a bullet is fired, a specific number of them will fire instead of one
+
+>A scatter that fires 5 bullets instead of one: ```{"scatter": 5}```
+
+"spin"
+>This property makes it so a bullet visually rotates by a certain speed
+
+>A spin that rotates by speed 45 ```{"spin": 45}```
+
+"pierce"
+>This property makes it define gow many enemies the bullet can pass through before being destroyed
+
+>A pierce that makes a bullet go through 2 enemies instead of one ```{"pierce": 2}```
+
+"shatter"
+>This property makes it so when the bullet hits an enemy it "shatters" into multiple different bullets
+
+>A shatter that makes it so if a bullet hits an enemy it splits into 3: ```{"shatter": 3}```
+
+"seeking"
+>This property makes it so the bullet will gravitate towards the nearest enemy depending on how high the value is, 1 for low, 10 for high
+
+>A bullet that will almost always hit an enemy: ```{"seeking": 100}```
+
+"orelevel"
+>This property defines how much of a corresponding ore tile will generate
+
+>A orelevel that will barely cover a map with the corresponding ore: ```{"orelevel": -0.9}```
+
 
 # typedata
 Here is each value in typedata:
