@@ -67,7 +67,7 @@ I will show you what changed would have to be made to make this turn conveyor
 >NOTE! IF YOU ARE MAKING A CONVEYOR OTHER THAN A STRAIGHT ONE, THE PRICE MUST BE 0 SO THEN IT DOSENT SHOW UP IN THE SHOP!!
 
 ## Multiple inputs
-the next conveyour we will add is the "threeoneconveyor"
+the next conveyor we will add is the "threeoneconveyor"
 
 ![image](https://github.com/user-attachments/assets/c64bea52-928f-4db2-a0df-ad690f50cb42)
 
