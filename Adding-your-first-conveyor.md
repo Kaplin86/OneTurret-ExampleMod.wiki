@@ -63,6 +63,9 @@ I will show you what changed would have to be made to make this turn conveyor
 "outputside"
 >originally we used "west" as we can see items will exit out to the left but, for the turn it would still be east as from the image we can see they still exit out to the right.
 
+
+>NOTE! IF YOU ARE MAKING A CONVEYOR OTHER THAN A STRAIGHT ONE, THE PRICE MUST BE 0 SO THEN IT DOSENT SHOW UP IN THE SHOP!!
+
 ## Multiple inputs
 the next conveyour we will add is the "threeoneconveyor"
 
