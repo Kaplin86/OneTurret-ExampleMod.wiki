@@ -7,7 +7,7 @@ It is highly encouraged to check out these pages before continuing!
 
 # Dataside
 We will start by creating a simple item which will be the result of a drill mining our ore
->see [Proper Spriting](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-item) on how to make a custom item
+>see [Adding your first item](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-item) on how to make a custom item
 
 ![image](https://github.com/user-attachments/assets/8c086cd4-31d1-46a8-84de-4e2eb882c65f)
 
