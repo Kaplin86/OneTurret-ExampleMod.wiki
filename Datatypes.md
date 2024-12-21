@@ -87,6 +87,11 @@ Here is each property and what they achieve:
 
 >A orelevel that will barely cover a map with the corresponding ore: ```{"orelevel": -0.9}```
 
+"sellprice"
+>This property defines how much a bullet will sell for in the market (overwriting the damage * 2 base sell price)
+
+>A bullet that will sell for 99999: ```{"sellprice": 99999}
+
 
 # typedata
 Here is each value in typedata:
