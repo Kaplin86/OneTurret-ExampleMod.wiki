@@ -30,7 +30,7 @@ and now the ore will work!!
 # Testing
 
 make or modify a custom map to add your ores
-> When editing your map's data refernce your mods identifier then your ore 
+> When editing your map's ore spawning data reference your mods identifier then your ore 
 
 ![image](https://github.com/user-attachments/assets/e8d84df3-23d9-44c1-a7bc-cb7662e8924e)
 
