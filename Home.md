@@ -4,6 +4,7 @@ Whenever you require help, remember you can go to the [One Turret Discord Server
 - [Setting up your mod](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Setting-up-your-mod)
 - [Adding your first item](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-item)
 - [Adding your first building](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-building)
+- [Adding your first ore](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Adding-your-first-ore)
 - [Replacing textures](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Replacing-textures)
 - Custom Conveyors
 - [Uploading your mod to mod browser](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Uploading-your-mod-to-browser)
