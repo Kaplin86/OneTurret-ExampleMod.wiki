@@ -37,7 +37,7 @@
 		"worktime":0.25,
 		"showprogress":false,
 		"freeinput":true,
-		"price":100,
+		"price":0,
 		"subtype":"transporters"
 }
 ```
@@ -60,7 +60,7 @@
 		"worktime":0.25,
 		"showprogress":false,
 		"freeinput":true,
-		"price":100,
+		"price":0,
 		"subtype":"transporters"
 }
 ```
@@ -82,7 +82,7 @@
 		"worktime":0.25,
 		"showprogress":false,
 		"freeinput":true,
-		"price":100,
+		"price":0,
 		"subtype":"transporters"
 }
 ```
@@ -104,7 +104,7 @@
 		"worktime":0.25,
 		"showprogress":false,
 		"freeinput":true,
-		"price":100,
+		"price":0,
 		"subtype":"transporters"
 }
 ```
@@ -126,7 +126,7 @@
 		"worktime":0.25,
 		"showprogress":false,
 		"freeinput":true,
-		"price":100,
+		"price":0,
 		"subtype":"transporters"
 }
 ```
@@ -148,7 +148,7 @@
 		"worktime":0.25,
 		"showprogress":false,
 		"freeinput":true,
-		"price":100,
+		"price":0,
 		"subtype":"transporters"
 }
 ```
