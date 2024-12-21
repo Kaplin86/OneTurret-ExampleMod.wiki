@@ -133,6 +133,9 @@ Here is each value in typedata:
 "subtype"
 > The subtype isnt just a visual category, but entirely chooses the action the tile will do. There are three main subtypes, that being "transporters", "producers" and "converters".
 
+"wavestart"
+> The wavestart defines at what wave a building can be unlocked, for example the makeket uses wavestart of 1 to unlock after wave one has been defeated
+
  ## typedata for 2x2
 The only thing that changes for 2x2 tiles is inputside and output side
 It is nice to imagine your 2 by 2 tile as this:
