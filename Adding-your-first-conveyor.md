@@ -55,12 +55,46 @@ I will show you what changed would have to be made to make this turn conveyor
 ![image](https://github.com/user-attachments/assets/cebe19cd-36fa-4e01-88db-fc7397e45647)
 
 "internalname"
->here we used "conveyor" for a straight one but for this turn we would use "turnconveyor"
+>originally we used "conveyor" for a straight one but, for this turn we would use "turnconveyor"
 
 "inputside"
->here we used "east" as we can see items will come in from the right but for the turn it would be "north" as we can see items are supose to come from the top
+>originally we used "east" as we can see items will come in from the right but, for the turn it would be "north" as we can see items are supose to come from the top
 
 "outputside"
->here we used "west" as we can see items will exit out to the left but for the turn it would still be east as from the image we can see they still exit out to the right
+>originally we used "west" as we can see items will exit out to the left but, for the turn it would still be east as from the image we can see they still exit out to the right.
 
+## Multiple inputs
+the next conveyour we will add is the "threeoneconveyor"
 
+![image](https://github.com/user-attachments/assets/c64bea52-928f-4db2-a0df-ad690f50cb42)
+
+As we can see from this image we are going to work with multiple inputs.
+Dont be afraid, its super easy!!
+
+all we would do is this ```"inputside": ["north","east","south"]```
+it is just a list of sides it will take inputs from so the:
+- top
+- right
+- bottom
+
+and then we would make "outputside" east as that is the last direction avalable!
+
+# Visualside
+
+After you have created all the jsons you want add the images for your conveyors into a folder
+
+![image](https://github.com/user-attachments/assets/87cc697d-4c75-4b56-9e6a-d198483f3b6b)
+
+# Congrats
+
+You should be all set to test your new conveyor out!!
+
+![image](https://github.com/user-attachments/assets/f5798648-329b-4c75-9ddb-7dab66c7ba6d)
+
+# Further Resources
+
+If you want to make all 7 resources i would reccomend you take a look at
+
+>The official [One Turret typedata](https://drive.google.com/file/d/1iiIUQ3A3E9_IMb_WPjXfyv07jS1we9iB/view?usp=drive_link) to see how all the conveyors and buildings work
+
+>The list of all [Conveyor Types](https://github.com/Kaplin86/OneTurret-ExampleMod/wiki/Conveyor-Types)
