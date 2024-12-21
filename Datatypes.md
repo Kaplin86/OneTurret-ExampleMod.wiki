@@ -63,9 +63,9 @@ Here is each property and what they achieve:
 >A scatter that fires 5 bullets instead of one: ```{"scatter": 5}```
 
 "spin"
->This property makes it so a bullet visually rotates by a certain speed
+>This property makes it so a bullet visually rotates a certain number of degrees per second
 
->A spin that rotates by speed 45 ```{"spin": 45}```
+>A spin that rotates 45 a second```{"spin": 45}```
 
 "pierce"
 >This property makes it define gow many enemies the bullet can pass through before being destroyed
